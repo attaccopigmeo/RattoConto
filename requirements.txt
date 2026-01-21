@@ -1,0 +1,7 @@
+aiogram==3.4.1
+SQLAlchemy==2.0.25
+asyncpg==0.29.0
+python-dotenv==1.0.1
+tabulate
+pandas==2.2.0
+matplotlib==3.8.2
