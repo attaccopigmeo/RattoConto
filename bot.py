@@ -42,7 +42,7 @@ expends = sqlalchemy.Table(
 @dp.message(Command('add'))
 async def cmd_add(message: types.Message, command: CommandObject):
     if command.args is None:
-        await message.answer('Ошибка! Необходимо предоставить данные o расходах в формате <code>сумма категория описание</code>.')
+        await message.answer('Ошибка! Необходимо предоставить данные o расходах в формате <code>категория сумма описание</code>.')
         return
     try:
         category, amount, descr = command.args.split(' ', maxsplit=2)
@@ -56,7 +56,7 @@ async def cmd_add(message: types.Message, command: CommandObject):
             ))
             await conn.commit()
     except ValueError:
-        await message.answer('Ошибка! Необходимо предоставить данные o расходах в формате <code>сумма категория описание</code>.')
+        await message.answer('Ошибка! Необходимо предоставить данные o расходах в формате <code>категория сумма описание</code>.')
         return
 
 
